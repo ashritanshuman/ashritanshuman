@@ -2,7 +2,7 @@
   <br/><br/>
 
   <div align="center">
-    <img src="./assets/terminal.svg" alt="Terminal Introduction" width="640"/>
+    <img src="./assets/terminal.svg" alt="Terminal Introduction" width="828"/>
   </div>
 </div>
 
