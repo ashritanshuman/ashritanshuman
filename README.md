@@ -1,6 +1,6 @@
 <div align="center">
   <div align="center">
-    <img src="./assets/terminal.svg" alt="Terminal Introduction" width="828"/>
+    <img src="./assets/terminal.svg" alt="Terminal Introduction" width="728"/>
   </div>
 </div>
 
