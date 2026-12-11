@@ -4,8 +4,6 @@
   <div align="center">
     <img src="./assets/terminal.svg" alt="Terminal Introduction" width="640"/>
   </div>
-
-  <br/><br/>
 </div>
 
 <br/>
